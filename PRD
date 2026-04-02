@@ -1,0 +1,31 @@
+# Project Name: Concept-to-Camera (C2C)
+
+Company: Main Concept Media, LLC
+Founder: Angelo Franklin
+Objective: A "No-Drawing" storyboard platform that generates playable, audio-synced cinematic drafts from raw text or voice.
+
+1. The Problem Statement
+Most storyboarding tools require drawing skills or result in "stick figure" layouts that fail to convey the "vibe" of a film. This leads to a massive gap between the Script and the First Day of Production.
+
+2. The Solution (The "C2C" Promise)
+A multi-mode environment where AI handles the illustration and cinematography logic, allowing the creator to focus on Directing (blocking, pacing, and performance) rather than Drawing.
+
+3. Core Features (The "Must-Haves")
+3D Ghost-Actor Puppetry: Drag-and-drop mannequins that snap to professional camera angles.
+
+The "Identity Seed" System: Ensures character faces and outfits stay 100% consistent across 1,000 panels.
+
+The Playable Timeline: A multitrack editor for Visuals, Dialogue (TTS), Music, and SFX.
+
+The "What's Missing?" Button: An AI consultant that scans the storyboard against Law_01_Cinematography.md.
+
+1. User Workflow (The "Golden Path")
+Brainstorm: Voice-to-text an idea (e.g., "A heist in a rainy neon city").
+
+Script: AI generates a breakdown; user refines dialogue.
+
+Blocking: User places 3D "Ghost Actors" on a simple grid.
+
+Render: AI "Skins" the 3D scene into high-fidelity cinematic art.
+
+Playback: User watches the storyboard with "Animatic" motion and temp audio.

@@ -1,0 +1,23 @@
+Global Project Metadata: * Project_ID, Founder_ID (Main Concept Media), Genre_Preset (e.g., Horror/Sci-Fi), Aspect_Ratio.
+
+Identity Vault:
+
+Stores Identity_Seeds for every character.
+
+Links to "Reference Images" used for AI consistency.
+
+The Scene Tree:
+
+Scene [X]:
+
+Script_Text: The raw dialogue and action lines.
+
+3D_Environment_Map: Coordinates for every prop and "Ghost Actor."
+
+Panel [001]:
+
+Camera_Data: Focal length, height, angle (Dutch/Low/High).
+
+AI_Prompt_Snapshot: The exact text used to render the image.
+
+Audio_Layers: Timestamped links to TTS dialogue and SFX.

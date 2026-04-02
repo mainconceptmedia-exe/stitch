@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Courier+Prime&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── ATLAS System (Obsidian Legibility) ─────────────────────────────── */
+
+:root,
+[data-theme="dark"] {
+  --primary: #06b6d4;    /* cyan-500 */
+  --accent: #22d3ee;     /* cyan-400 */
+  --bg: #020617;         /* slate-950 */
+  --surface: #0a0a0f;    /* slate-1000 (Custom) */
+  --border: #1e293b;     /* slate-800 */
+  --text: #f1f5f9;       /* slate-100 */
+  --text-muted: #475569; /* slate-500 */
+  --selection: rgba(6, 182, 212, 0.3);
+}
+
+[data-theme="light"] {
+  --primary: #0891b2;
+  --accent: #06b6d4;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --selection: rgba(8, 145, 178, 0.2);
+}
+
+[data-theme='nordic'] {
+  --bg: #1e293b;
+  --primary: #38bdf8;
+  --accent: #a78bfa;
+}
+
+[data-theme='lair'] {
+  --bg: #000000;
+  --primary: #0891b2;
+  --accent: #7c3aed;
+}
+
+[data-theme='neon'] {
+  --bg: #0f172a;
+  --primary: #22d3ee;
+  --accent: #c084fc;
+}
+
+@keyframes pulse-magenta {
+  0% { border-color: rgba(255, 0, 255, 0.4); box-shadow: 0 0 10px rgba(255, 0, 255, 0.2); }
+  50% { border-color: rgba(255, 0, 255, 1); box-shadow: 0 0 25px rgba(255, 0, 255, 0.6); }
+  100% { border-color: rgba(255, 0, 255, 0.4); box-shadow: 0 0 10px rgba(255, 0, 255, 0.2); }
+}
+
+.animate-pulse-magenta {
+  animation: pulse-magenta 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ─── Base ─────────────────────────────────────────────────────────── */
+
+@layer base {
+  html {
+    font-size: 112.5%;
+  }
+
+  body {
+    @apply antialiased;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    letter-spacing: -0.015em;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* ATLAS Components */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.2);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Card Engine */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Obsidian Textures */
+.bg-slate-1000 {
+  background-color: #050510;
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(6, 182, 212, 0.3);
+  }
+}
+
+/* Mode Transition */
+.mode-transition-enter {
+  animation: mode-enter 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes mode-enter {
+  from { opacity: 0; transform: translateY(15px); filter: blur(10px); }
+  to   { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
